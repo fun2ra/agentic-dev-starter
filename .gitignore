@@ -1,0 +1,15 @@
+node_modules
+dist
+coverage
+playwright-report
+test-results
+.agent-runs
+
+# Secrets never go in the repo. Agents are also denied from reading them (.claude/settings.json).
+.env
+.env.*
+!.env.example
+
+# Personal Claude Code overrides stay local.
+.claude/settings.local.json
+CLAUDE.local.md
